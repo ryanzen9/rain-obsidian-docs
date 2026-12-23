@@ -4,21 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "7f0581acb1b50858",
+        "id": "20c9ec43a1275dae",
         "type": "tabs",
         "children": [
           {
-            "id": "00c09fd27c4d82de",
+            "id": "02c296b039a96491",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "ArchitectureDesign/🚀 Pnpm + Lerna + Turbo 进行 Monorepo 进行后端项目架构搭建.md",
-                "mode": "preview",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "🚀 Pnpm + Lerna + Turbo 进行 Monorepo 进行后端项目架构搭建"
+              "title": "新标签页"
             }
           }
         ]
@@ -41,7 +37,9 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": false
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
               "title": "文件列表"
@@ -53,7 +51,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "分布式事务",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -156,25 +154,48 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "ArchitectureDesign/🚀 Pnpm + Lerna + Turbo 进行 Monorepo 进行后端项目架构搭建.md",
                 "followCursor": false,
-                "showSearch": true,
+                "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "🚀 Pnpm + Lerna + Turbo 进行 Monorepo 进行后端项目架构搭建 的大纲"
+              "title": "大纲"
+            }
+          },
+          {
+            "id": "2790505b40caf1fa",
+            "type": "leaf",
+            "state": {
+              "type": "yolo-sparkle-view",
+              "state": {},
+              "icon": "sparkles",
+              "title": "灵光写作"
+            }
+          },
+          {
+            "id": "22458199172cd86f",
+            "type": "leaf",
+            "state": {
+              "type": "yolo-chat-view",
+              "state": {
+                "currentConversationId": "cd21f807-684d-48d1-9c97-3597aaf30619",
+                "currentConversationTitle": "开源项目学习清单总结"
+              },
+              "icon": "yolo-orbit",
+              "title": "开源项目学习清单总结"
             }
           }
         ],
-        "currentTab": 4
+        "currentTab": 6
       }
     ],
     "direction": "horizontal",
-    "width": 327.5
+    "width": 490.5
   },
   "left-ribbon": {
     "hiddenItems": {
-      "claudian:Open Claudian": false,
+      "yolo:打开灵光写作": false,
+      "yolo:YOLO Chat": false,
       "switcher:打开快速切换": false,
       "graph:查看关系图谱": false,
       "canvas:新建白板": false,
@@ -182,50 +203,55 @@
       "templates:插入模板": false,
       "command-palette:打开命令面板": false,
       "bases:新建数据库": false,
-      "fast-note-sync:Fast Sync: 同步全部笔记": false,
-      "fast-note-sync:FNS菜单": false
+      "fast-note-sync:FNS菜单": false,
+      "obsidian-excalidraw-plugin:New drawing": false,
+      "yolo:新建 YOLO 白板": false,
+      "yolo:打开学习模式": false
     }
   },
-  "active": "00c09fd27c4d82de",
+  "active": "22458199172cd86f",
   "lastOpenFiles": [
-    "Development/TypeScript/🚀 二、Prisma 实战指南：为什么历史迁移文件是神圣不可侵犯的？.md",
-    "Drawing 2026-05-11 18.07.53.excalidraw.md",
-    "Development/TypeScript/🚀 三、Prisma 实战指南：现代声明式迁移 vs. 传统ORM开发流程.md",
-    "ArchitectureDesign/分布式事务.md",
-    "Development/TypeScript/🚀 四、Prisma 实战指南：构建基于NestJS+Prisma的DDD项目模版.md",
-    "ArchitectureDesign/分布式事务的梳理与实现.md",
+    "YOLO/data/module-settings/learning.json",
+    "YOLO/data/module-intent-v1/learning.json",
+    "YOLO/data/module-intent-v1",
+    "YOLO/data/chats/v1_d465e4a4-6bcd-4d02-bb78-f28562cb75b2.json",
+    "YOLO/data/chats/v1_c7da9951-e23c-4211-b692-d98e71da3cd6.json",
+    "YOLO/data/chats/v1_41c90d34-c856-47a7-9902-81810b726f3c.json",
+    "YOLO/data/chats/v1_000f1b45-cda3-4c31-99ff-34a785aefea7.json",
+    "YOLO/data/chats/edit_review_snapshots/c7da9951-e23c-4211-b692-d98e71da3cd6.json",
+    "YOLO/data/chats/edit_review_snapshots/41c90d34-c856-47a7-9902-81810b726f3c.json",
+    "YOLO/data/chats/edit_review_snapshots",
+    "YOLO/data/chats/chat_snapshots/d465e4a4-6bcd-4d02-bb78-f28562cb75b2.json",
+    "Work/assets/205abf8c-a87e-99f4-77a2-49be22e5c31c.webp",
+    "Work/assets/205abf8c-a87e-99f4-77a2-49be22e5c31c 1.webp",
+    "Work/欢迎.md",
+    "Other/Todo.md",
+    "Other/Cook.md",
+    "OpenSource/头脑风暴.md",
+    "OpenSource/Oh-My-Codex.md",
+    "Excalidraw/Drawing 2026-08-07 23.12.00.excalidraw.md",
+    "Development/项目开发中的测试编写与维护.md",
+    "Development/TypeScript/从零开始搭建一个 Pnpm Monorepo 项目脚手架.md",
+    "Development/TypeScript/TanStack Table 快速入门.md",
+    "Development/React/React 后台搭建.md",
+    "Development/React/Next.js SEO 集成.md",
+    "Development/React/Next.js SEO 优化指南.md",
+    "Database/分布式事务的梳理与实现.md",
+    "Database/PostgreSQL 的备份以及还原方案.md",
+    "CodeBeyond/Github 与 VsCode 相关 AI 自动化配置.md",
+    "Clippings/Cloudflare Tunnel 内网穿透完整配置指南 - 零公网IP实现域名直连.md",
     "ArchitectureDesign/商城项目实现高并发下库存的控制.md",
-    "测试画图.md",
-    "Development/TypeScript/NestJS 整合 RabbitMQ 实现消息队列.md",
-    "Development/TypeScript/Prisma Schema 声明规范.md",
-    "Database/PostgreSQL 并发事务下的读写问题.md",
-    "Insight/Claude Code 辅助开发.md",
-    "Development/TypeScript/backup.md",
-    "docs/superpowers/specs/2026-05-10-nestjs-rabbitmq-article-design.md",
-    "docs/superpowers/specs",
-    "docs/superpowers",
-    "docs",
-    "Development/TypeScript/OAuth 2.0 详解，为你的应用接入 LinuxDO SSO 登录.md",
-    "OpenSource/开源项目学习清单.md",
-    "ArchitectureDesign/ORM设计模式：Active Record 和 Data Mapper.md",
-    "ArchitectureDesign/🐳 构建一个健壮的DDD领域驱动设计架构.md",
-    "ArchitectureDesign/🚀 Pnpm + Lerna + Turbo 进行 Monorepo 进行后端项目架构搭建.md",
-    "Clippings/Agent 开发学习路径.md",
-    "Clippings/想在国内折腾全屋 Matter？这可能是一场属于极客的「苦修」 - 少数派.md",
-    "Archive/系统设计 RESTful API 使用问题和建议.md",
-    "Archive/如何正确保存和传输敏感数据？.md",
-    "Archive/跨源资源共享（CORS）.md",
-    "Clippings/分享我转 AI 方向的学习路径和工作转变_哔哩哔哩_bilibili.md",
-    "Archive/Vibecoding 入门教程（macOS + Windows CLI + VS Code skil）.md",
-    "Insight",
+    "OpenSource/soybean-admin-nestjs/Soybean Admin NestJS 学习(4)：使用Casbin实现用户角色授权策略.md",
+    "OpenSource/soybean-admin-nestjs/Soybean Admin NestJS 学习(3)：使用CQRS模块实现事件驱动.md",
+    "OpenSource/soybean-admin-nestjs/Soybean Admin NestJS 学习(2)：使用Passport实现登录认证.md",
+    "OpenSource/soybean-admin-nestjs/Soybean Admin NestJS 学习(1)：基础入门与环境搭建.md",
+    "OpenSource/Oh-My-Codex 使用.md",
+    "Development/TypeScript/🚀 搭建 nestjs-ddd-gen CLI 脚手架.md",
+    "Development/TypeScript/🚀 四、Prisma 实战指南：构建基于NestJS+Prisma的DDD项目模版.md",
+    "Development/TypeScript/🚀 二、Prisma 实战指南：为什么历史迁移文件是神圣不可侵犯的？.md",
+    "Public/205abf8c-a87e-99f4-77a2-49be22e5c31c.webp",
     "OpenSource/image.png",
     "OpenSource/image-2.png",
-    "OpenSource/image-1.png",
-    "OpenSource/soybean-admin-nestjs",
-    "OpenSource",
-    "Development/TypeScript",
-    "Development/Java",
-    "Development/Flutter",
-    "Development"
+    "OpenSource/image-1.png"
   ]
 }

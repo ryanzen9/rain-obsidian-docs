@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "id": "learning",
+  "version": "0.1.2",
+  "hostApi": "^1.4.0",
+  "dataSchemas": {
+    "settings": {
+      "readMin": 0,
+      "readMax": 1,
+      "write": 1
+    }
+  },
+  "variants": [
+    {
+      "platform": "desktop",
+      "entry": "entry.js",
+      "files": [
+        {
+          "role": "entry",
+          "name": "entry.js",
+          "path": "entry.js",
+          "byteSize": 1058641,
+          "sha256": "fe62b87abec7654b2d5f1abe9d9506bbf0208be31f873e07757a709cf2538d38",
+          "url": "https://github.com/Lapis0x0/obsidian-yolo/releases/download/learning%2Fv0.1.2/entry.js",
+          "storage": "module"
+        },
+        {
+          "role": "style",
+          "name": "style.css",
+          "path": "style.css",
+          "byteSize": 106697,
+          "sha256": "61dcea34d35e28d4f26a5911e5529a611ca39d5afdbb8e8f4b81ff9c43bc1bb3",
+          "url": "https://github.com/Lapis0x0/obsidian-yolo/releases/download/learning%2Fv0.1.2/style.css",
+          "storage": "module"
+        }
+      ]
+    },
+    {
+      "platform": "mobile",
+      "entry": "entry.js",
+      "files": [
+        {
+          "role": "entry",
+          "name": "entry.js",
+          "path": "entry.js",
+          "byteSize": 1058641,
+          "sha256": "fe62b87abec7654b2d5f1abe9d9506bbf0208be31f873e07757a709cf2538d38",
+          "url": "https://github.com/Lapis0x0/obsidian-yolo/releases/download/learning%2Fv0.1.2/entry.js",
+          "storage": "module"
+        },
+        {
+          "role": "style",
+          "name": "style.css",
+          "path": "style.css",
+          "byteSize": 106697,
+          "sha256": "61dcea34d35e28d4f26a5911e5529a611ca39d5afdbb8e8f4b81ff9c43bc1bb3",
+          "url": "https://github.com/Lapis0x0/obsidian-yolo/releases/download/learning%2Fv0.1.2/style.css",
+          "storage": "module"
+        }
+      ]
+    }
+  ]
+}
