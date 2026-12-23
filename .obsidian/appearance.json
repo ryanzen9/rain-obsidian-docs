@@ -8,5 +8,6 @@
   "baseFontSize": 18,
   "enabledCssSnippets": [
     "custom-width"
-  ]
+  ],
+  "showRibbon": true
 }

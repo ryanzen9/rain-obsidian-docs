@@ -4,17 +4,24 @@
     "type": "split",
     "children": [
       {
-        "id": "20c9ec43a1275dae",
+        "id": "c6f69fb4f828e442",
         "type": "tabs",
         "children": [
           {
-            "id": "02c296b039a96491",
+            "id": "7e4efb0254d1d25a",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "CodeBeyond/Github 与 VsCode 相关 AI 自动化配置.md",
+                "mode": "preview",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
               "icon": "lucide-file",
-              "title": "新标签页"
+              "title": "Github 与 VsCode 相关 AI 自动化配置"
             }
           }
         ]
@@ -154,6 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
+                "file": "CodeBeyond/Github 与 VsCode 相关 AI 自动化配置.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -168,8 +176,8 @@
             "state": {
               "type": "yolo-sparkle-view",
               "state": {},
-              "icon": "sparkles",
-              "title": "灵光写作"
+              "icon": "lucide-ghost",
+              "title": "yolo-sparkle-view"
             }
           },
           {
@@ -181,8 +189,8 @@
                 "currentConversationId": "cd21f807-684d-48d1-9c97-3597aaf30619",
                 "currentConversationTitle": "开源项目学习清单总结"
               },
-              "icon": "yolo-orbit",
-              "title": "开源项目学习清单总结"
+              "icon": "lucide-ghost",
+              "title": "yolo-chat-view"
             }
           }
         ],
@@ -190,27 +198,23 @@
       }
     ],
     "direction": "horizontal",
-    "width": 490.5
+    "width": 490.5,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
-      "yolo:打开灵光写作": false,
-      "yolo:YOLO Chat": false,
       "switcher:打开快速切换": false,
       "graph:查看关系图谱": false,
       "canvas:新建白板": false,
       "daily-notes:打开/创建今天的日记": false,
       "templates:插入模板": false,
       "command-palette:打开命令面板": false,
-      "bases:新建数据库": false,
-      "fast-note-sync:FNS菜单": false,
-      "obsidian-excalidraw-plugin:New drawing": false,
-      "yolo:新建 YOLO 白板": false,
-      "yolo:打开学习模式": false
+      "bases:新建数据库": false
     }
   },
-  "active": "22458199172cd86f",
+  "active": "7e4efb0254d1d25a",
   "lastOpenFiles": [
+    "CodeBeyond/Github 与 VsCode 相关 AI 自动化配置.md",
     "YOLO/data/module-settings/learning.json",
     "YOLO/data/module-intent-v1/learning.json",
     "YOLO/data/module-intent-v1",
@@ -221,7 +225,6 @@
     "YOLO/data/chats/edit_review_snapshots/c7da9951-e23c-4211-b692-d98e71da3cd6.json",
     "YOLO/data/chats/edit_review_snapshots/41c90d34-c856-47a7-9902-81810b726f3c.json",
     "YOLO/data/chats/edit_review_snapshots",
-    "YOLO/data/chats/chat_snapshots/d465e4a4-6bcd-4d02-bb78-f28562cb75b2.json",
     "Work/assets/205abf8c-a87e-99f4-77a2-49be22e5c31c.webp",
     "Work/assets/205abf8c-a87e-99f4-77a2-49be22e5c31c 1.webp",
     "Work/欢迎.md",
@@ -238,7 +241,6 @@
     "Development/React/Next.js SEO 优化指南.md",
     "Database/分布式事务的梳理与实现.md",
     "Database/PostgreSQL 的备份以及还原方案.md",
-    "CodeBeyond/Github 与 VsCode 相关 AI 自动化配置.md",
     "Clippings/Cloudflare Tunnel 内网穿透完整配置指南 - 零公网IP实现域名直连.md",
     "ArchitectureDesign/商城项目实现高并发下库存的控制.md",
     "OpenSource/soybean-admin-nestjs/Soybean Admin NestJS 学习(4)：使用Casbin实现用户角色授权策略.md",
